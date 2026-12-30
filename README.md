@@ -4,6 +4,12 @@ Full-stack property management app built with React, Express and PostgreSQL.
 
 Landlords can register, manage properties, tenants and rent payments, and view dashboard totals calculated with SQL joins and aggregates.
 
+## Live Demo
+
+https://property-manager-react-postgres.onrender.com
+
+Register a new account to try the app.
+
 ## Tech Stack
 
 - Frontend: React, Vite, React Router, Lucide React
